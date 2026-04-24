@@ -1,0 +1,1026 @@
+GPU Batch Image Processing — Execution Log
+
+[  1] img_000.png sobel 128x128 0.1074 ms
+[  1] img_000.png blur 128x128 0.0844 ms
+[  1] img_000.png sharpen 128x128 0.0904 ms
+[  1] img_000.png emboss 128x128 0.0792 ms
+[  2] img_001.png sobel 128x128 0.0784 ms
+[  2] img_001.png blur 128x128 0.0796 ms
+[  2] img_001.png sharpen 128x128 0.0798 ms
+[  2] img_001.png emboss 128x128 0.0815 ms
+[  3] img_002.png sobel 128x128 0.0769 ms
+[  3] img_002.png blur 128x128 0.0698 ms
+[  3] img_002.png sharpen 128x128 0.0800 ms
+[  3] img_002.png emboss 128x128 0.0785 ms
+[  4] img_003.png sobel 128x128 0.0765 ms
+[  4] img_003.png blur 128x128 0.0721 ms
+[  4] img_003.png sharpen 128x128 0.0832 ms
+[  4] img_003.png emboss 128x128 0.0853 ms
+[  5] img_004.png sobel 128x128 0.0819 ms
+[  5] img_004.png blur 128x128 0.0714 ms
+[  5] img_004.png sharpen 128x128 0.0864 ms
+[  5] img_004.png emboss 128x128 0.0840 ms
+[  6] img_005.png sobel 128x128 0.0844 ms
+[  6] img_005.png blur 128x128 0.0713 ms
+[  6] img_005.png sharpen 128x128 0.0857 ms
+[  6] img_005.png emboss 128x128 0.0808 ms
+[  7] img_006.png sobel 128x128 0.0817 ms
+[  7] img_006.png blur 128x128 0.0743 ms
+[  7] img_006.png sharpen 128x128 0.0852 ms
+[  7] img_006.png emboss 128x128 0.0770 ms
+[  8] img_007.png sobel 128x128 0.0782 ms
+[  8] img_007.png blur 128x128 0.0733 ms
+[  8] img_007.png sharpen 128x128 0.0836 ms
+[  8] img_007.png emboss 128x128 0.0853 ms
+[  9] img_008.png sobel 128x128 0.0832 ms
+[  9] img_008.png blur 128x128 0.0768 ms
+[  9] img_008.png sharpen 128x128 0.0808 ms
+[  9] img_008.png emboss 128x128 0.0763 ms
+[ 10] img_009.png sobel 128x128 0.0843 ms
+[ 10] img_009.png blur 128x128 0.0737 ms
+[ 10] img_009.png sharpen 128x128 0.0853 ms
+[ 10] img_009.png emboss 128x128 0.0814 ms
+[ 11] img_010.png sobel 128x128 0.0730 ms
+[ 11] img_010.png blur 128x128 0.0746 ms
+[ 11] img_010.png sharpen 128x128 0.0837 ms
+[ 11] img_010.png emboss 128x128 0.0839 ms
+[ 12] img_011.png sobel 128x128 0.0765 ms
+[ 12] img_011.png blur 128x128 0.0722 ms
+[ 12] img_011.png sharpen 128x128 0.0789 ms
+[ 12] img_011.png emboss 128x128 0.0788 ms
+[ 13] img_012.png sobel 128x128 0.0765 ms
+[ 13] img_012.png blur 128x128 0.0729 ms
+[ 13] img_012.png sharpen 128x128 0.0748 ms
+[ 13] img_012.png emboss 128x128 0.0819 ms
+[ 14] img_013.png sobel 128x128 0.0843 ms
+[ 14] img_013.png blur 128x128 0.0753 ms
+[ 14] img_013.png sharpen 128x128 0.0852 ms
+[ 14] img_013.png emboss 128x128 0.0826 ms
+[ 15] img_014.png sobel 128x128 0.0843 ms
+[ 15] img_014.png blur 128x128 0.0812 ms
+[ 15] img_014.png sharpen 128x128 0.0854 ms
+[ 15] img_014.png emboss 128x128 0.0815 ms
+[ 16] img_015.png sobel 128x128 0.0813 ms
+[ 16] img_015.png blur 128x128 0.0770 ms
+[ 16] img_015.png sharpen 128x128 0.0775 ms
+[ 16] img_015.png emboss 128x128 0.0747 ms
+[ 17] img_016.png sobel 128x128 0.0797 ms
+[ 17] img_016.png blur 128x128 0.0776 ms
+[ 17] img_016.png sharpen 128x128 0.0850 ms
+[ 17] img_016.png emboss 128x128 0.0792 ms
+[ 18] img_017.png sobel 128x128 0.0767 ms
+[ 18] img_017.png blur 128x128 0.0755 ms
+[ 18] img_017.png sharpen 128x128 0.0812 ms
+[ 18] img_017.png emboss 128x128 0.0807 ms
+[ 19] img_018.png sobel 128x128 0.0795 ms
+[ 19] img_018.png blur 128x128 0.0785 ms
+[ 19] img_018.png sharpen 128x128 0.0819 ms
+[ 19] img_018.png emboss 128x128 0.0849 ms
+[ 20] img_019.png sobel 128x128 0.0824 ms
+[ 20] img_019.png blur 128x128 0.0797 ms
+[ 20] img_019.png sharpen 128x128 0.0864 ms
+[ 20] img_019.png emboss 128x128 0.0790 ms
+[ 21] img_020.png sobel 128x128 0.0828 ms
+[ 21] img_020.png blur 128x128 0.0762 ms
+[ 21] img_020.png sharpen 128x128 0.0857 ms
+[ 21] img_020.png emboss 128x128 0.0815 ms
+[ 22] img_021.png sobel 128x128 0.0829 ms
+[ 22] img_021.png blur 128x128 0.0771 ms
+[ 22] img_021.png sharpen 128x128 0.0830 ms
+[ 22] img_021.png emboss 128x128 0.0762 ms
+[ 23] img_022.png sobel 128x128 0.0766 ms
+[ 23] img_022.png blur 128x128 0.0768 ms
+[ 23] img_022.png sharpen 128x128 0.0872 ms
+[ 23] img_022.png emboss 128x128 0.0808 ms
+[ 24] img_023.png sobel 128x128 0.0811 ms
+[ 24] img_023.png blur 128x128 0.0729 ms
+[ 24] img_023.png sharpen 128x128 0.0796 ms
+[ 24] img_023.png emboss 128x128 0.0786 ms
+[ 25] img_024.png sobel 128x128 0.0837 ms
+[ 25] img_024.png blur 128x128 0.0723 ms
+[ 25] img_024.png sharpen 128x128 0.0810 ms
+[ 25] img_024.png emboss 128x128 0.0812 ms
+[ 26] img_025.png sobel 128x128 0.0808 ms
+[ 26] img_025.png blur 128x128 0.0770 ms
+[ 26] img_025.png sharpen 128x128 0.0880 ms
+[ 26] img_025.png emboss 128x128 0.0825 ms
+[ 27] img_026.png sobel 128x128 0.0810 ms
+[ 27] img_026.png blur 128x128 0.0780 ms
+[ 27] img_026.png sharpen 128x128 0.0803 ms
+[ 27] img_026.png emboss 128x128 0.0785 ms
+[ 28] img_027.png sobel 128x128 0.0760 ms
+[ 28] img_027.png blur 128x128 0.0774 ms
+[ 28] img_027.png sharpen 128x128 0.0855 ms
+[ 28] img_027.png emboss 128x128 0.0795 ms
+[ 29] img_028.png sobel 128x128 0.0770 ms
+[ 29] img_028.png blur 128x128 0.0742 ms
+[ 29] img_028.png sharpen 128x128 0.0811 ms
+[ 29] img_028.png emboss 128x128 0.0772 ms
+[ 30] img_029.png sobel 128x128 0.0776 ms
+[ 30] img_029.png blur 128x128 0.0713 ms
+[ 30] img_029.png sharpen 128x128 0.0837 ms
+[ 30] img_029.png emboss 128x128 0.0791 ms
+[ 31] img_030.png sobel 128x128 0.0820 ms
+[ 31] img_030.png blur 128x128 0.0742 ms
+[ 31] img_030.png sharpen 128x128 0.0868 ms
+[ 31] img_030.png emboss 128x128 0.0799 ms
+[ 32] img_031.png sobel 128x128 0.0857 ms
+[ 32] img_031.png blur 128x128 0.0742 ms
+[ 32] img_031.png sharpen 128x128 0.0825 ms
+[ 32] img_031.png emboss 128x128 0.0751 ms
+[ 33] img_032.png sobel 128x128 0.0785 ms
+[ 33] img_032.png blur 128x128 0.0801 ms
+[ 33] img_032.png sharpen 128x128 0.0871 ms
+[ 33] img_032.png emboss 128x128 0.0834 ms
+[ 34] img_033.png sobel 128x128 0.0830 ms
+[ 34] img_033.png blur 128x128 0.0793 ms
+[ 34] img_033.png sharpen 128x128 0.0815 ms
+[ 34] img_033.png emboss 128x128 0.0846 ms
+[ 35] img_034.png sobel 128x128 0.0783 ms
+[ 35] img_034.png blur 128x128 0.0732 ms
+[ 35] img_034.png sharpen 128x128 0.0804 ms
+[ 35] img_034.png emboss 128x128 0.0789 ms
+[ 36] img_035.png sobel 128x128 0.0853 ms
+[ 36] img_035.png blur 128x128 0.0723 ms
+[ 36] img_035.png sharpen 128x128 0.0827 ms
+[ 36] img_035.png emboss 128x128 0.0802 ms
+[ 37] img_036.png sobel 128x128 0.0815 ms
+[ 37] img_036.png blur 128x128 0.0789 ms
+[ 37] img_036.png sharpen 128x128 0.0847 ms
+[ 37] img_036.png emboss 128x128 0.0764 ms
+[ 38] img_037.png sobel 128x128 0.0851 ms
+[ 38] img_037.png blur 128x128 0.0778 ms
+[ 38] img_037.png sharpen 128x128 0.0804 ms
+[ 38] img_037.png emboss 128x128 0.0838 ms
+[ 39] img_038.png sobel 128x128 0.0792 ms
+[ 39] img_038.png blur 128x128 0.0758 ms
+[ 39] img_038.png sharpen 128x128 0.0800 ms
+[ 39] img_038.png emboss 128x128 0.0777 ms
+[ 40] img_039.png sobel 128x128 0.0850 ms
+[ 40] img_039.png blur 128x128 0.0773 ms
+[ 40] img_039.png sharpen 128x128 0.0813 ms
+[ 40] img_039.png emboss 128x128 0.0852 ms
+[ 41] img_040.png sobel 128x128 0.0837 ms
+[ 41] img_040.png blur 128x128 0.0730 ms
+[ 41] img_040.png sharpen 128x128 0.0874 ms
+[ 41] img_040.png emboss 128x128 0.0775 ms
+[ 42] img_041.png sobel 128x128 0.0790 ms
+[ 42] img_041.png blur 128x128 0.0767 ms
+[ 42] img_041.png sharpen 128x128 0.0814 ms
+[ 42] img_041.png emboss 128x128 0.0835 ms
+[ 43] img_042.png sobel 128x128 0.0771 ms
+[ 43] img_042.png blur 128x128 0.0793 ms
+[ 43] img_042.png sharpen 128x128 0.0865 ms
+[ 43] img_042.png emboss 128x128 0.0802 ms
+[ 44] img_043.png sobel 128x128 0.0803 ms
+[ 44] img_043.png blur 128x128 0.0746 ms
+[ 44] img_043.png sharpen 128x128 0.0837 ms
+[ 44] img_043.png emboss 128x128 0.0810 ms
+[ 45] img_044.png sobel 128x128 0.0793 ms
+[ 45] img_044.png blur 128x128 0.0716 ms
+[ 45] img_044.png sharpen 128x128 0.0805 ms
+[ 45] img_044.png emboss 128x128 0.0823 ms
+[ 46] img_045.png sobel 128x128 0.0855 ms
+[ 46] img_045.png blur 128x128 0.0718 ms
+[ 46] img_045.png sharpen 128x128 0.0821 ms
+[ 46] img_045.png emboss 128x128 0.0801 ms
+[ 47] img_046.png sobel 128x128 0.0759 ms
+[ 47] img_046.png blur 128x128 0.0710 ms
+[ 47] img_046.png sharpen 128x128 0.0833 ms
+[ 47] img_046.png emboss 128x128 0.0822 ms
+[ 48] img_047.png sobel 128x128 0.0828 ms
+[ 48] img_047.png blur 128x128 0.0804 ms
+[ 48] img_047.png sharpen 128x128 0.0798 ms
+[ 48] img_047.png emboss 128x128 0.0774 ms
+[ 49] img_048.png sobel 128x128 0.0808 ms
+[ 49] img_048.png blur 128x128 0.0744 ms
+[ 49] img_048.png sharpen 128x128 0.0886 ms
+[ 49] img_048.png emboss 128x128 0.0783 ms
+[ 50] img_049.png sobel 128x128 0.0860 ms
+[ 50] img_049.png blur 128x128 0.0766 ms
+[ 50] img_049.png sharpen 128x128 0.0865 ms
+[ 50] img_049.png emboss 128x128 0.0789 ms
+[ 51] img_050.png sobel 128x128 0.0808 ms
+[ 51] img_050.png blur 128x128 0.0720 ms
+[ 51] img_050.png sharpen 128x128 0.0762 ms
+[ 51] img_050.png emboss 128x128 0.0794 ms
+[ 52] img_051.png sobel 128x128 0.0786 ms
+[ 52] img_051.png blur 128x128 0.0740 ms
+[ 52] img_051.png sharpen 128x128 0.0797 ms
+[ 52] img_051.png emboss 128x128 0.0838 ms
+[ 53] img_052.png sobel 128x128 0.0807 ms
+[ 53] img_052.png blur 128x128 0.0792 ms
+[ 53] img_052.png sharpen 128x128 0.0810 ms
+[ 53] img_052.png emboss 128x128 0.0761 ms
+[ 54] img_053.png sobel 128x128 0.0846 ms
+[ 54] img_053.png blur 128x128 0.0763 ms
+[ 54] img_053.png sharpen 128x128 0.0833 ms
+[ 54] img_053.png emboss 128x128 0.0801 ms
+[ 55] img_054.png sobel 128x128 0.0852 ms
+[ 55] img_054.png blur 128x128 0.0792 ms
+[ 55] img_054.png sharpen 128x128 0.0797 ms
+[ 55] img_054.png emboss 128x128 0.0812 ms
+[ 56] img_055.png sobel 128x128 0.0779 ms
+[ 56] img_055.png blur 128x128 0.0733 ms
+[ 56] img_055.png sharpen 128x128 0.0844 ms
+[ 56] img_055.png emboss 128x128 0.0737 ms
+[ 57] img_056.png sobel 128x128 0.0758 ms
+[ 57] img_056.png blur 128x128 0.0760 ms
+[ 57] img_056.png sharpen 128x128 0.0830 ms
+[ 57] img_056.png emboss 128x128 0.0798 ms
+[ 58] img_057.png sobel 128x128 0.0849 ms
+[ 58] img_057.png blur 128x128 0.0752 ms
+[ 58] img_057.png sharpen 128x128 0.0801 ms
+[ 58] img_057.png emboss 128x128 0.0792 ms
+[ 59] img_058.png sobel 128x128 0.0769 ms
+[ 59] img_058.png blur 128x128 0.0736 ms
+[ 59] img_058.png sharpen 128x128 0.0837 ms
+[ 59] img_058.png emboss 128x128 0.0781 ms
+[ 60] img_059.png sobel 128x128 0.0848 ms
+[ 60] img_059.png blur 128x128 0.0728 ms
+[ 60] img_059.png sharpen 128x128 0.0880 ms
+[ 60] img_059.png emboss 128x128 0.0819 ms
+[ 61] img_060.png sobel 128x128 0.0857 ms
+[ 61] img_060.png blur 128x128 0.0738 ms
+[ 61] img_060.png sharpen 128x128 0.0861 ms
+[ 61] img_060.png emboss 128x128 0.0780 ms
+[ 62] img_061.png sobel 128x128 0.0790 ms
+[ 62] img_061.png blur 128x128 0.0809 ms
+[ 62] img_061.png sharpen 128x128 0.0811 ms
+[ 62] img_061.png emboss 128x128 0.0797 ms
+[ 63] img_062.png sobel 128x128 0.0855 ms
+[ 63] img_062.png blur 128x128 0.0778 ms
+[ 63] img_062.png sharpen 128x128 0.0862 ms
+[ 63] img_062.png emboss 128x128 0.0825 ms
+[ 64] img_063.png sobel 128x128 0.0767 ms
+[ 64] img_063.png blur 128x128 0.0752 ms
+[ 64] img_063.png sharpen 128x128 0.0814 ms
+[ 64] img_063.png emboss 128x128 0.0831 ms
+[ 65] img_064.png sobel 128x128 0.0779 ms
+[ 65] img_064.png blur 128x128 0.0738 ms
+[ 65] img_064.png sharpen 128x128 0.0862 ms
+[ 65] img_064.png emboss 128x128 0.0769 ms
+[ 66] img_065.png sobel 128x128 0.0842 ms
+[ 66] img_065.png blur 128x128 0.0722 ms
+[ 66] img_065.png sharpen 128x128 0.0812 ms
+[ 66] img_065.png emboss 128x128 0.0774 ms
+[ 67] img_066.png sobel 128x128 0.0837 ms
+[ 67] img_066.png blur 128x128 0.0731 ms
+[ 67] img_066.png sharpen 128x128 0.0840 ms
+[ 67] img_066.png emboss 128x128 0.0779 ms
+[ 68] img_067.png sobel 128x128 0.0786 ms
+[ 68] img_067.png blur 128x128 0.0753 ms
+[ 68] img_067.png sharpen 128x128 0.0857 ms
+[ 68] img_067.png emboss 128x128 0.0787 ms
+[ 69] img_068.png sobel 128x128 0.0741 ms
+[ 69] img_068.png blur 128x128 0.0752 ms
+[ 69] img_068.png sharpen 128x128 0.0838 ms
+[ 69] img_068.png emboss 128x128 0.0764 ms
+[ 70] img_069.png sobel 128x128 0.0856 ms
+[ 70] img_069.png blur 128x128 0.0783 ms
+[ 70] img_069.png sharpen 128x128 0.0874 ms
+[ 70] img_069.png emboss 128x128 0.0792 ms
+[ 71] img_070.png sobel 128x128 0.0784 ms
+[ 71] img_070.png blur 128x128 0.0725 ms
+[ 71] img_070.png sharpen 128x128 0.0873 ms
+[ 71] img_070.png emboss 128x128 0.0770 ms
+[ 72] img_071.png sobel 128x128 0.0771 ms
+[ 72] img_071.png blur 128x128 0.0716 ms
+[ 72] img_071.png sharpen 128x128 0.0842 ms
+[ 72] img_071.png emboss 128x128 0.0847 ms
+[ 73] img_072.png sobel 128x128 0.0768 ms
+[ 73] img_072.png blur 128x128 0.0725 ms
+[ 73] img_072.png sharpen 128x128 0.0856 ms
+[ 73] img_072.png emboss 128x128 0.0793 ms
+[ 74] img_073.png sobel 128x128 0.0861 ms
+[ 74] img_073.png blur 128x128 0.0763 ms
+[ 74] img_073.png sharpen 128x128 0.0793 ms
+[ 74] img_073.png emboss 128x128 0.0810 ms
+[ 75] img_074.png sobel 128x128 0.0799 ms
+[ 75] img_074.png blur 128x128 0.0739 ms
+[ 75] img_074.png sharpen 128x128 0.0824 ms
+[ 75] img_074.png emboss 128x128 0.0837 ms
+[ 76] img_075.png sobel 128x128 0.0815 ms
+[ 76] img_075.png blur 128x128 0.0735 ms
+[ 76] img_075.png sharpen 128x128 0.0878 ms
+[ 76] img_075.png emboss 128x128 0.0771 ms
+[ 77] img_076.png sobel 128x128 0.0815 ms
+[ 77] img_076.png blur 128x128 0.0775 ms
+[ 77] img_076.png sharpen 128x128 0.0830 ms
+[ 77] img_076.png emboss 128x128 0.0838 ms
+[ 78] img_077.png sobel 128x128 0.0771 ms
+[ 78] img_077.png blur 128x128 0.0733 ms
+[ 78] img_077.png sharpen 128x128 0.0782 ms
+[ 78] img_077.png emboss 128x128 0.0832 ms
+[ 79] img_078.png sobel 128x128 0.0770 ms
+[ 79] img_078.png blur 128x128 0.0712 ms
+[ 79] img_078.png sharpen 128x128 0.0821 ms
+[ 79] img_078.png emboss 128x128 0.0774 ms
+[ 80] img_079.png sobel 128x128 0.0833 ms
+[ 80] img_079.png blur 128x128 0.0713 ms
+[ 80] img_079.png sharpen 128x128 0.0839 ms
+[ 80] img_079.png emboss 128x128 0.0748 ms
+[ 81] img_080.png sobel 128x128 0.0809 ms
+[ 81] img_080.png blur 128x128 0.0800 ms
+[ 81] img_080.png sharpen 128x128 0.0805 ms
+[ 81] img_080.png emboss 128x128 0.0827 ms
+[ 82] img_081.png sobel 128x128 0.0850 ms
+[ 82] img_081.png blur 128x128 0.0735 ms
+[ 82] img_081.png sharpen 128x128 0.0822 ms
+[ 82] img_081.png emboss 128x128 0.0800 ms
+[ 83] img_082.png sobel 128x128 0.0827 ms
+[ 83] img_082.png blur 128x128 0.0766 ms
+[ 83] img_082.png sharpen 128x128 0.0805 ms
+[ 83] img_082.png emboss 128x128 0.0807 ms
+[ 84] img_083.png sobel 128x128 0.0845 ms
+[ 84] img_083.png blur 128x128 0.0728 ms
+[ 84] img_083.png sharpen 128x128 0.0852 ms
+[ 84] img_083.png emboss 128x128 0.0799 ms
+[ 85] img_084.png sobel 128x128 0.0761 ms
+[ 85] img_084.png blur 128x128 0.0807 ms
+[ 85] img_084.png sharpen 128x128 0.0841 ms
+[ 85] img_084.png emboss 128x128 0.0814 ms
+[ 86] img_085.png sobel 128x128 0.0870 ms
+[ 86] img_085.png blur 128x128 0.0738 ms
+[ 86] img_085.png sharpen 128x128 0.0813 ms
+[ 86] img_085.png emboss 128x128 0.0806 ms
+[ 87] img_086.png sobel 128x128 0.0859 ms
+[ 87] img_086.png blur 128x128 0.0787 ms
+[ 87] img_086.png sharpen 128x128 0.0880 ms
+[ 87] img_086.png emboss 128x128 0.0805 ms
+[ 88] img_087.png sobel 128x128 0.0823 ms
+[ 88] img_087.png blur 128x128 0.0786 ms
+[ 88] img_087.png sharpen 128x128 0.0830 ms
+[ 88] img_087.png emboss 128x128 0.0788 ms
+[ 89] img_088.png sobel 128x128 0.0780 ms
+[ 89] img_088.png blur 128x128 0.0798 ms
+[ 89] img_088.png sharpen 128x128 0.0782 ms
+[ 89] img_088.png emboss 128x128 0.0773 ms
+[ 90] img_089.png sobel 128x128 0.0797 ms
+[ 90] img_089.png blur 128x128 0.0713 ms
+[ 90] img_089.png sharpen 128x128 0.0822 ms
+[ 90] img_089.png emboss 128x128 0.0777 ms
+[ 91] img_090.png sobel 128x128 0.0770 ms
+[ 91] img_090.png blur 128x128 0.0813 ms
+[ 91] img_090.png sharpen 128x128 0.0869 ms
+[ 91] img_090.png emboss 128x128 0.0820 ms
+[ 92] img_091.png sobel 128x128 0.0832 ms
+[ 92] img_091.png blur 128x128 0.0750 ms
+[ 92] img_091.png sharpen 128x128 0.0816 ms
+[ 92] img_091.png emboss 128x128 0.0816 ms
+[ 93] img_092.png sobel 128x128 0.0788 ms
+[ 93] img_092.png blur 128x128 0.0793 ms
+[ 93] img_092.png sharpen 128x128 0.0792 ms
+[ 93] img_092.png emboss 128x128 0.0828 ms
+[ 94] img_093.png sobel 128x128 0.0822 ms
+[ 94] img_093.png blur 128x128 0.0771 ms
+[ 94] img_093.png sharpen 128x128 0.0786 ms
+[ 94] img_093.png emboss 128x128 0.0796 ms
+[ 95] img_094.png sobel 128x128 0.0843 ms
+[ 95] img_094.png blur 128x128 0.0741 ms
+[ 95] img_094.png sharpen 128x128 0.0791 ms
+[ 95] img_094.png emboss 128x128 0.0827 ms
+[ 96] img_095.png sobel 128x128 0.0773 ms
+[ 96] img_095.png blur 128x128 0.0771 ms
+[ 96] img_095.png sharpen 128x128 0.0821 ms
+[ 96] img_095.png emboss 128x128 0.0830 ms
+[ 97] img_096.png sobel 128x128 0.0763 ms
+[ 97] img_096.png blur 128x128 0.0808 ms
+[ 97] img_096.png sharpen 128x128 0.0811 ms
+[ 97] img_096.png emboss 128x128 0.0837 ms
+[ 98] img_097.png sobel 128x128 0.0841 ms
+[ 98] img_097.png blur 128x128 0.0733 ms
+[ 98] img_097.png sharpen 128x128 0.0882 ms
+[ 98] img_097.png emboss 128x128 0.0856 ms
+[ 99] img_098.png sobel 128x128 0.0778 ms
+[ 99] img_098.png blur 128x128 0.0775 ms
+[ 99] img_098.png sharpen 128x128 0.0847 ms
+[ 99] img_098.png emboss 128x128 0.0841 ms
+[100] img_099.png sobel 128x128 0.0768 ms
+[100] img_099.png blur 128x128 0.0728 ms
+[100] img_099.png sharpen 128x128 0.0880 ms
+[100] img_099.png emboss 128x128 0.0803 ms
+[101] img_100.png sobel 128x128 0.0845 ms
+[101] img_100.png blur 128x128 0.0712 ms
+[101] img_100.png sharpen 128x128 0.0799 ms
+[101] img_100.png emboss 128x128 0.0810 ms
+[102] img_101.png sobel 128x128 0.0843 ms
+[102] img_101.png blur 128x128 0.0721 ms
+[102] img_101.png sharpen 128x128 0.0806 ms
+[102] img_101.png emboss 128x128 0.0754 ms
+[103] img_102.png sobel 128x128 0.0817 ms
+[103] img_102.png blur 128x128 0.0754 ms
+[103] img_102.png sharpen 128x128 0.0784 ms
+[103] img_102.png emboss 128x128 0.0764 ms
+[104] img_103.png sobel 128x128 0.0757 ms
+[104] img_103.png blur 128x128 0.0750 ms
+[104] img_103.png sharpen 128x128 0.0850 ms
+[104] img_103.png emboss 128x128 0.0756 ms
+[105] img_104.png sobel 128x128 0.0791 ms
+[105] img_104.png blur 128x128 0.0790 ms
+[105] img_104.png sharpen 128x128 0.0805 ms
+[105] img_104.png emboss 128x128 0.0817 ms
+[106] img_105.png sobel 128x128 0.0779 ms
+[106] img_105.png blur 128x128 0.0677 ms
+[106] img_105.png sharpen 128x128 0.0838 ms
+[106] img_105.png emboss 128x128 0.0780 ms
+[107] img_106.png sobel 128x128 0.0767 ms
+[107] img_106.png blur 128x128 0.0793 ms
+[107] img_106.png sharpen 128x128 0.0868 ms
+[107] img_106.png emboss 128x128 0.0804 ms
+[108] img_107.png sobel 128x128 0.0761 ms
+[108] img_107.png blur 128x128 0.0795 ms
+[108] img_107.png sharpen 128x128 0.0781 ms
+[108] img_107.png emboss 128x128 0.0776 ms
+[109] img_108.png sobel 128x128 0.0764 ms
+[109] img_108.png blur 128x128 0.0736 ms
+[109] img_108.png sharpen 128x128 0.0811 ms
+[109] img_108.png emboss 128x128 0.0850 ms
+[110] img_109.png sobel 128x128 0.0781 ms
+[110] img_109.png blur 128x128 0.0726 ms
+[110] img_109.png sharpen 128x128 0.0799 ms
+[110] img_109.png emboss 128x128 0.0831 ms
+[111] img_110.png sobel 128x128 0.0829 ms
+[111] img_110.png blur 128x128 0.0801 ms
+[111] img_110.png sharpen 128x128 0.0814 ms
+[111] img_110.png emboss 128x128 0.0843 ms
+[112] img_111.png sobel 128x128 0.0829 ms
+[112] img_111.png blur 128x128 0.0711 ms
+[112] img_111.png sharpen 128x128 0.0854 ms
+[112] img_111.png emboss 128x128 0.0787 ms
+[113] img_112.png sobel 128x128 0.0794 ms
+[113] img_112.png blur 128x128 0.0738 ms
+[113] img_112.png sharpen 128x128 0.0870 ms
+[113] img_112.png emboss 128x128 0.0840 ms
+[114] img_113.png sobel 128x128 0.0785 ms
+[114] img_113.png blur 128x128 0.0797 ms
+[114] img_113.png sharpen 128x128 0.0875 ms
+[114] img_113.png emboss 128x128 0.0824 ms
+[115] img_114.png sobel 128x128 0.0780 ms
+[115] img_114.png blur 128x128 0.0777 ms
+[115] img_114.png sharpen 128x128 0.0815 ms
+[115] img_114.png emboss 128x128 0.0835 ms
+[116] img_115.png sobel 128x128 0.0828 ms
+[116] img_115.png blur 128x128 0.0761 ms
+[116] img_115.png sharpen 128x128 0.0811 ms
+[116] img_115.png emboss 128x128 0.0792 ms
+[117] img_116.png sobel 128x128 0.0815 ms
+[117] img_116.png blur 128x128 0.0796 ms
+[117] img_116.png sharpen 128x128 0.0892 ms
+[117] img_116.png emboss 128x128 0.0803 ms
+[118] img_117.png sobel 128x128 0.0728 ms
+[118] img_117.png blur 128x128 0.0730 ms
+[118] img_117.png sharpen 128x128 0.0870 ms
+[118] img_117.png emboss 128x128 0.0790 ms
+[119] img_118.png sobel 128x128 0.0824 ms
+[119] img_118.png blur 128x128 0.0797 ms
+[119] img_118.png sharpen 128x128 0.0892 ms
+[119] img_118.png emboss 128x128 0.0901 ms
+[120] img_119.png sobel 128x128 0.0840 ms
+[120] img_119.png blur 128x128 0.0791 ms
+[120] img_119.png sharpen 128x128 0.0897 ms
+[120] img_119.png emboss 128x128 0.0833 ms
+[121] img_120.png sobel 128x128 0.0824 ms
+[121] img_120.png blur 128x128 0.0805 ms
+[121] img_120.png sharpen 128x128 0.0928 ms
+[121] img_120.png emboss 128x128 0.0863 ms
+[122] img_121.png sobel 128x128 0.0859 ms
+[122] img_121.png blur 128x128 0.0816 ms
+[122] img_121.png sharpen 128x128 0.0933 ms
+[122] img_121.png emboss 128x128 0.0929 ms
+[123] img_122.png sobel 128x128 0.0815 ms
+[123] img_122.png blur 128x128 0.0730 ms
+[123] img_122.png sharpen 128x128 0.0830 ms
+[123] img_122.png emboss 128x128 0.0853 ms
+[124] img_123.png sobel 128x128 0.0793 ms
+[124] img_123.png blur 128x128 0.0731 ms
+[124] img_123.png sharpen 128x128 0.0801 ms
+[124] img_123.png emboss 128x128 0.0768 ms
+[125] img_124.png sobel 128x128 0.0860 ms
+[125] img_124.png blur 128x128 0.0799 ms
+[125] img_124.png sharpen 128x128 0.0842 ms
+[125] img_124.png emboss 128x128 0.0787 ms
+[126] img_125.png sobel 128x128 0.0857 ms
+[126] img_125.png blur 128x128 0.0788 ms
+[126] img_125.png sharpen 128x128 0.0888 ms
+[126] img_125.png emboss 128x128 0.0803 ms
+[127] img_126.png sobel 128x128 0.0846 ms
+[127] img_126.png blur 128x128 0.0725 ms
+[127] img_126.png sharpen 128x128 0.0830 ms
+[127] img_126.png emboss 128x128 0.0785 ms
+[128] img_127.png sobel 128x128 0.0858 ms
+[128] img_127.png blur 128x128 0.0786 ms
+[128] img_127.png sharpen 128x128 0.0863 ms
+[128] img_127.png emboss 128x128 0.0762 ms
+[129] img_128.png sobel 128x128 0.0796 ms
+[129] img_128.png blur 128x128 0.0768 ms
+[129] img_128.png sharpen 128x128 0.0853 ms
+[129] img_128.png emboss 128x128 0.0804 ms
+[130] img_129.png sobel 128x128 0.0769 ms
+[130] img_129.png blur 128x128 0.0790 ms
+[130] img_129.png sharpen 128x128 0.0859 ms
+[130] img_129.png emboss 128x128 0.0860 ms
+[131] img_130.png sobel 128x128 0.0801 ms
+[131] img_130.png blur 128x128 0.0803 ms
+[131] img_130.png sharpen 128x128 0.0797 ms
+[131] img_130.png emboss 128x128 0.0797 ms
+[132] img_131.png sobel 128x128 0.0840 ms
+[132] img_131.png blur 128x128 0.0753 ms
+[132] img_131.png sharpen 128x128 0.0805 ms
+[132] img_131.png emboss 128x128 0.0861 ms
+[133] img_132.png sobel 128x128 0.0831 ms
+[133] img_132.png blur 128x128 0.0791 ms
+[133] img_132.png sharpen 128x128 0.0859 ms
+[133] img_132.png emboss 128x128 0.0866 ms
+[134] img_133.png sobel 128x128 0.0857 ms
+[134] img_133.png blur 128x128 0.0778 ms
+[134] img_133.png sharpen 128x128 0.0851 ms
+[134] img_133.png emboss 128x128 0.0827 ms
+[135] img_134.png sobel 128x128 0.0797 ms
+[135] img_134.png blur 128x128 0.0736 ms
+[135] img_134.png sharpen 128x128 0.0850 ms
+[135] img_134.png emboss 128x128 0.0828 ms
+[136] img_135.png sobel 128x128 0.0822 ms
+[136] img_135.png blur 128x128 0.0730 ms
+[136] img_135.png sharpen 128x128 0.0849 ms
+[136] img_135.png emboss 128x128 0.0787 ms
+[137] img_136.png sobel 128x128 0.0817 ms
+[137] img_136.png blur 128x128 0.0749 ms
+[137] img_136.png sharpen 128x128 0.0857 ms
+[137] img_136.png emboss 128x128 0.0846 ms
+[138] img_137.png sobel 128x128 0.0749 ms
+[138] img_137.png blur 128x128 0.0738 ms
+[138] img_137.png sharpen 128x128 0.0844 ms
+[138] img_137.png emboss 128x128 0.0824 ms
+[139] img_138.png sobel 128x128 0.0849 ms
+[139] img_138.png blur 128x128 0.0756 ms
+[139] img_138.png sharpen 128x128 0.0864 ms
+[139] img_138.png emboss 128x128 0.0860 ms
+[140] img_139.png sobel 128x128 0.0768 ms
+[140] img_139.png blur 128x128 0.0760 ms
+[140] img_139.png sharpen 128x128 0.0860 ms
+[140] img_139.png emboss 128x128 0.0809 ms
+[141] img_140.png sobel 128x128 0.0763 ms
+[141] img_140.png blur 128x128 0.0707 ms
+[141] img_140.png sharpen 128x128 0.0808 ms
+[141] img_140.png emboss 128x128 0.0771 ms
+[142] img_141.png sobel 128x128 0.0843 ms
+[142] img_141.png blur 128x128 0.0782 ms
+[142] img_141.png sharpen 128x128 0.0877 ms
+[142] img_141.png emboss 128x128 0.0794 ms
+[143] img_142.png sobel 128x128 0.0777 ms
+[143] img_142.png blur 128x128 0.0803 ms
+[143] img_142.png sharpen 128x128 0.0883 ms
+[143] img_142.png emboss 128x128 0.0806 ms
+[144] img_143.png sobel 128x128 0.0765 ms
+[144] img_143.png blur 128x128 0.0750 ms
+[144] img_143.png sharpen 128x128 0.0842 ms
+[144] img_143.png emboss 128x128 0.0805 ms
+[145] img_144.png sobel 128x128 0.0816 ms
+[145] img_144.png blur 128x128 0.0717 ms
+[145] img_144.png sharpen 128x128 0.0789 ms
+[145] img_144.png emboss 128x128 0.0847 ms
+[146] img_145.png sobel 128x128 0.0793 ms
+[146] img_145.png blur 128x128 0.0731 ms
+[146] img_145.png sharpen 128x128 0.0814 ms
+[146] img_145.png emboss 128x128 0.0817 ms
+[147] img_146.png sobel 128x128 0.0849 ms
+[147] img_146.png blur 128x128 0.0718 ms
+[147] img_146.png sharpen 128x128 0.0813 ms
+[147] img_146.png emboss 128x128 0.0774 ms
+[148] img_147.png sobel 128x128 0.0785 ms
+[148] img_147.png blur 128x128 0.0759 ms
+[148] img_147.png sharpen 128x128 0.0819 ms
+[148] img_147.png emboss 128x128 0.0782 ms
+[149] img_148.png sobel 128x128 0.0840 ms
+[149] img_148.png blur 128x128 0.0749 ms
+[149] img_148.png sharpen 128x128 0.0778 ms
+[149] img_148.png emboss 128x128 0.0794 ms
+[150] img_149.png sobel 128x128 0.0846 ms
+[150] img_149.png blur 128x128 0.0791 ms
+[150] img_149.png sharpen 128x128 0.0844 ms
+[150] img_149.png emboss 128x128 0.0812 ms
+[151] img_150.png sobel 128x128 0.0754 ms
+[151] img_150.png blur 128x128 0.0712 ms
+[151] img_150.png sharpen 128x128 0.0819 ms
+[151] img_150.png emboss 128x128 0.0842 ms
+[152] img_151.png sobel 128x128 0.0770 ms
+[152] img_151.png blur 128x128 0.0713 ms
+[152] img_151.png sharpen 128x128 0.0836 ms
+[152] img_151.png emboss 128x128 0.0810 ms
+[153] img_152.png sobel 128x128 0.0843 ms
+[153] img_152.png blur 128x128 0.0790 ms
+[153] img_152.png sharpen 128x128 0.0798 ms
+[153] img_152.png emboss 128x128 0.0752 ms
+[154] img_153.png sobel 128x128 0.0830 ms
+[154] img_153.png blur 128x128 0.0727 ms
+[154] img_153.png sharpen 128x128 0.0849 ms
+[154] img_153.png emboss 128x128 0.0806 ms
+[155] img_154.png sobel 128x128 0.0859 ms
+[155] img_154.png blur 128x128 0.0778 ms
+[155] img_154.png sharpen 128x128 0.0852 ms
+[155] img_154.png emboss 128x128 0.0846 ms
+[156] img_155.png sobel 128x128 0.0789 ms
+[156] img_155.png blur 128x128 0.0731 ms
+[156] img_155.png sharpen 128x128 0.0849 ms
+[156] img_155.png emboss 128x128 0.0803 ms
+[157] img_156.png sobel 128x128 0.0822 ms
+[157] img_156.png blur 128x128 0.0718 ms
+[157] img_156.png sharpen 128x128 0.0786 ms
+[157] img_156.png emboss 128x128 0.0870 ms
+[158] img_157.png sobel 128x128 0.0775 ms
+[158] img_157.png blur 128x128 0.0751 ms
+[158] img_157.png sharpen 128x128 0.0849 ms
+[158] img_157.png emboss 128x128 0.0780 ms
+[159] img_158.png sobel 128x128 0.0837 ms
+[159] img_158.png blur 128x128 0.0743 ms
+[159] img_158.png sharpen 128x128 0.0865 ms
+[159] img_158.png emboss 128x128 0.0774 ms
+[160] img_159.png sobel 128x128 0.0844 ms
+[160] img_159.png blur 128x128 0.0791 ms
+[160] img_159.png sharpen 128x128 0.0859 ms
+[160] img_159.png emboss 128x128 0.0760 ms
+[161] img_160.png sobel 128x128 0.0850 ms
+[161] img_160.png blur 128x128 0.0759 ms
+[161] img_160.png sharpen 128x128 0.0882 ms
+[161] img_160.png emboss 128x128 0.0807 ms
+[162] img_161.png sobel 128x128 0.0855 ms
+[162] img_161.png blur 128x128 0.0758 ms
+[162] img_161.png sharpen 128x128 0.0832 ms
+[162] img_161.png emboss 128x128 0.0785 ms
+[163] img_162.png sobel 128x128 0.0846 ms
+[163] img_162.png blur 128x128 0.0816 ms
+[163] img_162.png sharpen 128x128 0.0823 ms
+[163] img_162.png emboss 128x128 0.0790 ms
+[164] img_163.png sobel 128x128 0.0814 ms
+[164] img_163.png blur 128x128 0.0784 ms
+[164] img_163.png sharpen 128x128 0.0866 ms
+[164] img_163.png emboss 128x128 0.0781 ms
+[165] img_164.png sobel 128x128 0.0790 ms
+[165] img_164.png blur 128x128 0.0808 ms
+[165] img_164.png sharpen 128x128 0.0875 ms
+[165] img_164.png emboss 128x128 0.0757 ms
+[166] img_165.png sobel 128x128 0.0842 ms
+[166] img_165.png blur 128x128 0.0739 ms
+[166] img_165.png sharpen 128x128 0.0798 ms
+[166] img_165.png emboss 128x128 0.0771 ms
+[167] img_166.png sobel 128x128 0.0796 ms
+[167] img_166.png blur 128x128 0.0806 ms
+[167] img_166.png sharpen 128x128 0.0788 ms
+[167] img_166.png emboss 128x128 0.0791 ms
+[168] img_167.png sobel 128x128 0.0820 ms
+[168] img_167.png blur 128x128 0.0764 ms
+[168] img_167.png sharpen 128x128 0.0849 ms
+[168] img_167.png emboss 128x128 0.0812 ms
+[169] img_168.png sobel 128x128 0.0805 ms
+[169] img_168.png blur 128x128 0.0771 ms
+[169] img_168.png sharpen 128x128 0.0816 ms
+[169] img_168.png emboss 128x128 0.0867 ms
+[170] img_169.png sobel 128x128 0.0868 ms
+[170] img_169.png blur 128x128 0.0759 ms
+[170] img_169.png sharpen 128x128 0.0794 ms
+[170] img_169.png emboss 128x128 0.0803 ms
+[171] img_170.png sobel 128x128 0.0807 ms
+[171] img_170.png blur 128x128 0.0818 ms
+[171] img_170.png sharpen 128x128 0.0897 ms
+[171] img_170.png emboss 128x128 0.0844 ms
+[172] img_171.png sobel 128x128 0.0823 ms
+[172] img_171.png blur 128x128 0.0790 ms
+[172] img_171.png sharpen 128x128 0.0886 ms
+[172] img_171.png emboss 128x128 0.0815 ms
+[173] img_172.png sobel 128x128 0.0823 ms
+[173] img_172.png blur 128x128 0.0774 ms
+[173] img_172.png sharpen 128x128 0.0848 ms
+[173] img_172.png emboss 128x128 0.0779 ms
+[174] img_173.png sobel 128x128 0.0768 ms
+[174] img_173.png blur 128x128 0.0737 ms
+[174] img_173.png sharpen 128x128 0.0849 ms
+[174] img_173.png emboss 128x128 0.0785 ms
+[175] img_174.png sobel 128x128 0.0764 ms
+[175] img_174.png blur 128x128 0.0789 ms
+[175] img_174.png sharpen 128x128 0.0828 ms
+[175] img_174.png emboss 128x128 0.0796 ms
+[176] img_175.png sobel 128x128 0.0778 ms
+[176] img_175.png blur 128x128 0.0706 ms
+[176] img_175.png sharpen 128x128 0.0804 ms
+[176] img_175.png emboss 128x128 0.0843 ms
+[177] img_176.png sobel 128x128 0.0789 ms
+[177] img_176.png blur 128x128 0.0790 ms
+[177] img_176.png sharpen 128x128 0.0838 ms
+[177] img_176.png emboss 128x128 0.0831 ms
+[178] img_177.png sobel 128x128 0.0843 ms
+[178] img_177.png blur 128x128 0.0813 ms
+[178] img_177.png sharpen 128x128 0.0827 ms
+[178] img_177.png emboss 128x128 0.0776 ms
+[179] img_178.png sobel 128x128 0.0771 ms
+[179] img_178.png blur 128x128 0.0764 ms
+[179] img_178.png sharpen 128x128 0.0854 ms
+[179] img_178.png emboss 128x128 0.0816 ms
+[180] img_179.png sobel 128x128 0.0811 ms
+[180] img_179.png blur 128x128 0.0708 ms
+[180] img_179.png sharpen 128x128 0.0811 ms
+[180] img_179.png emboss 128x128 0.0803 ms
+[181] img_180.png sobel 128x128 0.0854 ms
+[181] img_180.png blur 128x128 0.0761 ms
+[181] img_180.png sharpen 128x128 0.0869 ms
+[181] img_180.png emboss 128x128 0.0809 ms
+[182] img_181.png sobel 128x128 0.0795 ms
+[182] img_181.png blur 128x128 0.0752 ms
+[182] img_181.png sharpen 128x128 0.0827 ms
+[182] img_181.png emboss 128x128 0.0811 ms
+[183] img_182.png sobel 128x128 0.0782 ms
+[183] img_182.png blur 128x128 0.0743 ms
+[183] img_182.png sharpen 128x128 0.0868 ms
+[183] img_182.png emboss 128x128 0.0854 ms
+[184] img_183.png sobel 128x128 0.0855 ms
+[184] img_183.png blur 128x128 0.0757 ms
+[184] img_183.png sharpen 128x128 0.0777 ms
+[184] img_183.png emboss 128x128 0.0767 ms
+[185] img_184.png sobel 128x128 0.0851 ms
+[185] img_184.png blur 128x128 0.0748 ms
+[185] img_184.png sharpen 128x128 0.0877 ms
+[185] img_184.png emboss 128x128 0.0847 ms
+[186] img_185.png sobel 128x128 0.0866 ms
+[186] img_185.png blur 128x128 0.0680 ms
+[186] img_185.png sharpen 128x128 0.0845 ms
+[186] img_185.png emboss 128x128 0.0803 ms
+[187] img_186.png sobel 128x128 0.0755 ms
+[187] img_186.png blur 128x128 0.0808 ms
+[187] img_186.png sharpen 128x128 0.0801 ms
+[187] img_186.png emboss 128x128 0.0850 ms
+[188] img_187.png sobel 128x128 0.0770 ms
+[188] img_187.png blur 128x128 0.0748 ms
+[188] img_187.png sharpen 128x128 0.0821 ms
+[188] img_187.png emboss 128x128 0.0784 ms
+[189] img_188.png sobel 128x128 0.0845 ms
+[189] img_188.png blur 128x128 0.0775 ms
+[189] img_188.png sharpen 128x128 0.0797 ms
+[189] img_188.png emboss 128x128 0.0844 ms
+[190] img_189.png sobel 128x128 0.0798 ms
+[190] img_189.png blur 128x128 0.0762 ms
+[190] img_189.png sharpen 128x128 0.0859 ms
+[190] img_189.png emboss 128x128 0.0859 ms
+[191] img_190.png sobel 128x128 0.0849 ms
+[191] img_190.png blur 128x128 0.0749 ms
+[191] img_190.png sharpen 128x128 0.0809 ms
+[191] img_190.png emboss 128x128 0.0781 ms
+[192] img_191.png sobel 128x128 0.0803 ms
+[192] img_191.png blur 128x128 0.0712 ms
+[192] img_191.png sharpen 128x128 0.0872 ms
+[192] img_191.png emboss 128x128 0.0863 ms
+[193] img_192.png sobel 128x128 0.0776 ms
+[193] img_192.png blur 128x128 0.0798 ms
+[193] img_192.png sharpen 128x128 0.0820 ms
+[193] img_192.png emboss 128x128 0.0833 ms
+[194] img_193.png sobel 128x128 0.0783 ms
+[194] img_193.png blur 128x128 0.0749 ms
+[194] img_193.png sharpen 128x128 0.0797 ms
+[194] img_193.png emboss 128x128 0.0855 ms
+[195] img_194.png sobel 128x128 0.0855 ms
+[195] img_194.png blur 128x128 0.0751 ms
+[195] img_194.png sharpen 128x128 0.0817 ms
+[195] img_194.png emboss 128x128 0.0795 ms
+[196] img_195.png sobel 128x128 0.0794 ms
+[196] img_195.png blur 128x128 0.0799 ms
+[196] img_195.png sharpen 128x128 0.0800 ms
+[196] img_195.png emboss 128x128 0.0794 ms
+[197] img_196.png sobel 128x128 0.0811 ms
+[197] img_196.png blur 128x128 0.0779 ms
+[197] img_196.png sharpen 128x128 0.0815 ms
+[197] img_196.png emboss 128x128 0.0804 ms
+[198] img_197.png sobel 128x128 0.0789 ms
+[198] img_197.png blur 128x128 0.0798 ms
+[198] img_197.png sharpen 128x128 0.0881 ms
+[198] img_197.png emboss 128x128 0.0863 ms
+[199] img_198.png sobel 128x128 0.0812 ms
+[199] img_198.png blur 128x128 0.0731 ms
+[199] img_198.png sharpen 128x128 0.0868 ms
+[199] img_198.png emboss 128x128 0.0783 ms
+[200] img_199.png sobel 128x128 0.0821 ms
+[200] img_199.png blur 128x128 0.0803 ms
+[200] img_199.png sharpen 128x128 0.0786 ms
+[200] img_199.png emboss 128x128 0.0822 ms
+[201] img_200.png sobel 128x128 0.0781 ms
+[201] img_200.png blur 128x128 0.0754 ms
+[201] img_200.png sharpen 128x128 0.0835 ms
+[201] img_200.png emboss 128x128 0.0790 ms
+[202] img_201.png sobel 128x128 0.0792 ms
+[202] img_201.png blur 128x128 0.0749 ms
+[202] img_201.png sharpen 128x128 0.0874 ms
+[202] img_201.png emboss 128x128 0.0791 ms
+[203] img_202.png sobel 128x128 0.0780 ms
+[203] img_202.png blur 128x128 0.0771 ms
+[203] img_202.png sharpen 128x128 0.0858 ms
+[203] img_202.png emboss 128x128 0.0855 ms
+[204] img_203.png sobel 128x128 0.0776 ms
+[204] img_203.png blur 128x128 0.0746 ms
+[204] img_203.png sharpen 128x128 0.0889 ms
+[204] img_203.png emboss 128x128 0.0905 ms
+[205] img_204.png sobel 128x128 0.0828 ms
+[205] img_204.png blur 128x128 0.0826 ms
+[205] img_204.png sharpen 128x128 0.0824 ms
+[205] img_204.png emboss 128x128 0.0807 ms
+[206] img_205.png sobel 128x128 0.0836 ms
+[206] img_205.png blur 128x128 0.0798 ms
+[206] img_205.png sharpen 128x128 0.0853 ms
+[206] img_205.png emboss 128x128 0.0825 ms
+[207] img_206.png sobel 128x128 0.0790 ms
+[207] img_206.png blur 128x128 0.0809 ms
+[207] img_206.png sharpen 128x128 0.0790 ms
+[207] img_206.png emboss 128x128 0.0825 ms
+[208] img_207.png sobel 128x128 0.0864 ms
+[208] img_207.png blur 128x128 0.0788 ms
+[208] img_207.png sharpen 128x128 0.0876 ms
+[208] img_207.png emboss 128x128 0.0787 ms
+[209] img_208.png sobel 128x128 0.0808 ms
+[209] img_208.png blur 128x128 0.0802 ms
+[209] img_208.png sharpen 128x128 0.0834 ms
+[209] img_208.png emboss 128x128 0.0861 ms
+[210] img_209.png sobel 128x128 0.0819 ms
+[210] img_209.png blur 128x128 0.0791 ms
+[210] img_209.png sharpen 128x128 0.0863 ms
+[210] img_209.png emboss 128x128 0.0790 ms
+[211] img_210.png sobel 128x128 0.0842 ms
+[211] img_210.png blur 128x128 0.0724 ms
+[211] img_210.png sharpen 128x128 0.0856 ms
+[211] img_210.png emboss 128x128 0.0835 ms
+[212] img_211.png sobel 128x128 0.0782 ms
+[212] img_211.png blur 128x128 0.0772 ms
+[212] img_211.png sharpen 128x128 0.0818 ms
+[212] img_211.png emboss 128x128 0.0821 ms
+[213] img_212.png sobel 128x128 0.0831 ms
+[213] img_212.png blur 128x128 0.0721 ms
+[213] img_212.png sharpen 128x128 0.0813 ms
+[213] img_212.png emboss 128x128 0.0849 ms
+[214] img_213.png sobel 128x128 0.0810 ms
+[214] img_213.png blur 128x128 0.0750 ms
+[214] img_213.png sharpen 128x128 0.0844 ms
+[214] img_213.png emboss 128x128 0.0822 ms
+[215] img_214.png sobel 128x128 0.0852 ms
+[215] img_214.png blur 128x128 0.0784 ms
+[215] img_214.png sharpen 128x128 0.0839 ms
+[215] img_214.png emboss 128x128 0.0783 ms
+[216] img_215.png sobel 128x128 0.0810 ms
+[216] img_215.png blur 128x128 0.0778 ms
+[216] img_215.png sharpen 128x128 0.0788 ms
+[216] img_215.png emboss 128x128 0.0822 ms
+[217] img_216.png sobel 128x128 0.0813 ms
+[217] img_216.png blur 128x128 0.0784 ms
+[217] img_216.png sharpen 128x128 0.0842 ms
+[217] img_216.png emboss 128x128 0.0816 ms
+[218] img_217.png sobel 128x128 0.0775 ms
+[218] img_217.png blur 128x128 0.0740 ms
+[218] img_217.png sharpen 128x128 0.0898 ms
+[218] img_217.png emboss 128x128 0.0838 ms
+[219] img_218.png sobel 128x128 0.0771 ms
+[219] img_218.png blur 128x128 0.0785 ms
+[219] img_218.png sharpen 128x128 0.0801 ms
+[219] img_218.png emboss 128x128 0.0854 ms
+[220] img_219.png sobel 128x128 0.0837 ms
+[220] img_219.png blur 128x128 0.0771 ms
+[220] img_219.png sharpen 128x128 0.0886 ms
+[220] img_219.png emboss 128x128 0.0864 ms
+[221] img_220.png sobel 128x128 0.0787 ms
+[221] img_220.png blur 128x128 0.0767 ms
+[221] img_220.png sharpen 128x128 0.0814 ms
+[221] img_220.png emboss 128x128 0.0773 ms
+[222] img_221.png sobel 128x128 0.0844 ms
+[222] img_221.png blur 128x128 0.0763 ms
+[222] img_221.png sharpen 128x128 0.0857 ms
+[222] img_221.png emboss 128x128 0.0856 ms
+[223] img_222.png sobel 128x128 0.0832 ms
+[223] img_222.png blur 128x128 0.0760 ms
+[223] img_222.png sharpen 128x128 0.0847 ms
+[223] img_222.png emboss 128x128 0.0821 ms
+[224] img_223.png sobel 128x128 0.0798 ms
+[224] img_223.png blur 128x128 0.0738 ms
+[224] img_223.png sharpen 128x128 0.0781 ms
+[224] img_223.png emboss 128x128 0.0759 ms
+[225] img_224.png sobel 128x128 0.0779 ms
+[225] img_224.png blur 128x128 0.0788 ms
+[225] img_224.png sharpen 128x128 0.0829 ms
+[225] img_224.png emboss 128x128 0.0845 ms
+[226] img_225.png sobel 128x128 0.0788 ms
+[226] img_225.png blur 128x128 0.0767 ms
+[226] img_225.png sharpen 128x128 0.0827 ms
+[226] img_225.png emboss 128x128 0.0859 ms
+[227] img_226.png sobel 128x128 0.0765 ms
+[227] img_226.png blur 128x128 0.0783 ms
+[227] img_226.png sharpen 128x128 0.0785 ms
+[227] img_226.png emboss 128x128 0.0842 ms
+[228] img_227.png sobel 128x128 0.0761 ms
+[228] img_227.png blur 128x128 0.0714 ms
+[228] img_227.png sharpen 128x128 0.0819 ms
+[228] img_227.png emboss 128x128 0.0779 ms
+[229] img_228.png sobel 128x128 0.0794 ms
+[229] img_228.png blur 128x128 0.0771 ms
+[229] img_228.png sharpen 128x128 0.0862 ms
+[229] img_228.png emboss 128x128 0.0838 ms
+[230] img_229.png sobel 128x128 0.0813 ms
+[230] img_229.png blur 128x128 0.0822 ms
+[230] img_229.png sharpen 128x128 0.0818 ms
+[230] img_229.png emboss 128x128 0.0818 ms
+[231] img_230.png sobel 128x128 0.0833 ms
+[231] img_230.png blur 128x128 0.0755 ms
+[231] img_230.png sharpen 128x128 0.0807 ms
+[231] img_230.png emboss 128x128 0.0795 ms
+[232] img_231.png sobel 128x128 0.0831 ms
+[232] img_231.png blur 128x128 0.0738 ms
+[232] img_231.png sharpen 128x128 0.0885 ms
+[232] img_231.png emboss 128x128 0.0817 ms
+[233] img_232.png sobel 128x128 0.0778 ms
+[233] img_232.png blur 128x128 0.0753 ms
+[233] img_232.png sharpen 128x128 0.0878 ms
+[233] img_232.png emboss 128x128 0.0756 ms
+[234] img_233.png sobel 128x128 0.0768 ms
+[234] img_233.png blur 128x128 0.0724 ms
+[234] img_233.png sharpen 128x128 0.0873 ms
+[234] img_233.png emboss 128x128 0.0760 ms
+[235] img_234.png sobel 128x128 0.0761 ms
+[235] img_234.png blur 128x128 0.0801 ms
+[235] img_234.png sharpen 128x128 0.0872 ms
+[235] img_234.png emboss 128x128 0.0824 ms
+[236] img_235.png sobel 128x128 0.0789 ms
+[236] img_235.png blur 128x128 0.0736 ms
+[236] img_235.png sharpen 128x128 0.0790 ms
+[236] img_235.png emboss 128x128 0.0775 ms
+[237] img_236.png sobel 128x128 0.0787 ms
+[237] img_236.png blur 128x128 0.0735 ms
+[237] img_236.png sharpen 128x128 0.0852 ms
+[237] img_236.png emboss 128x128 0.0805 ms
+[238] img_237.png sobel 128x128 0.0790 ms
+[238] img_237.png blur 128x128 0.0753 ms
+[238] img_237.png sharpen 128x128 0.0800 ms
+[238] img_237.png emboss 128x128 0.0786 ms
+[239] img_238.png sobel 128x128 0.0841 ms
+[239] img_238.png blur 128x128 0.0760 ms
+[239] img_238.png sharpen 128x128 0.0876 ms
+[239] img_238.png emboss 128x128 0.0855 ms
+[240] img_239.png sobel 128x128 0.0810 ms
+[240] img_239.png blur 128x128 0.0805 ms
+[240] img_239.png sharpen 128x128 0.0843 ms
+[240] img_239.png emboss 128x128 0.0808 ms
+[241] img_240.png sobel 128x128 0.0759 ms
+[241] img_240.png blur 128x128 0.0754 ms
+[241] img_240.png sharpen 128x128 0.0903 ms
+[241] img_240.png emboss 128x128 0.0811 ms
+[242] img_241.png sobel 128x128 0.0831 ms
+[242] img_241.png blur 128x128 0.0789 ms
+[242] img_241.png sharpen 128x128 0.0900 ms
+[242] img_241.png emboss 128x128 0.0815 ms
+[243] img_242.png sobel 128x128 0.0793 ms
+[243] img_242.png blur 128x128 0.0732 ms
+[243] img_242.png sharpen 128x128 0.0830 ms
+[243] img_242.png emboss 128x128 0.0793 ms
+[244] img_243.png sobel 128x128 0.0760 ms
+[244] img_243.png blur 128x128 0.0759 ms
+[244] img_243.png sharpen 128x128 0.0809 ms
+[244] img_243.png emboss 128x128 0.0853 ms
+[245] img_244.png sobel 128x128 0.0766 ms
+[245] img_244.png blur 128x128 0.0751 ms
+[245] img_244.png sharpen 128x128 0.0830 ms
+[245] img_244.png emboss 128x128 0.0828 ms
+[246] img_245.png sobel 128x128 0.0762 ms
+[246] img_245.png blur 128x128 0.0740 ms
+[246] img_245.png sharpen 128x128 0.0881 ms
+[246] img_245.png emboss 128x128 0.0820 ms
+[247] img_246.png sobel 128x128 0.0846 ms
+[247] img_246.png blur 128x128 0.0791 ms
+[247] img_246.png sharpen 128x128 0.0842 ms
+[247] img_246.png emboss 128x128 0.0821 ms
+[248] img_247.png sobel 128x128 0.0763 ms
+[248] img_247.png blur 128x128 0.0771 ms
+[248] img_247.png sharpen 128x128 0.0877 ms
+[248] img_247.png emboss 128x128 0.0771 ms
+[249] img_248.png sobel 128x128 0.0817 ms
+[249] img_248.png blur 128x128 0.0751 ms
+[249] img_248.png sharpen 128x128 0.0868 ms
+[249] img_248.png emboss 128x128 0.0852 ms
+[250] img_249.png sobel 128x128 0.0800 ms
+[250] img_249.png blur 128x128 0.0716 ms
+[250] img_249.png sharpen 128x128 0.0774 ms
+[250] img_249.png emboss 128x128 0.0845 ms
+[251] img_250.png sobel 128x128 0.0800 ms
+[251] img_250.png blur 128x128 0.0792 ms
+[251] img_250.png sharpen 128x128 0.0812 ms
+[251] img_250.png emboss 128x128 0.0789 ms
+[252] img_251.png sobel 128x128 0.0831 ms
+[252] img_251.png blur 128x128 0.0732 ms
+[252] img_251.png sharpen 128x128 0.0825 ms
+[252] img_251.png emboss 128x128 0.0794 ms
+[253] img_252.png sobel 128x128 0.0812 ms
+[253] img_252.png blur 128x128 0.0792 ms
+[253] img_252.png sharpen 128x128 0.0856 ms
+[253] img_252.png emboss 128x128 0.0853 ms
+[254] img_253.png sobel 128x128 0.0797 ms
+[254] img_253.png blur 128x128 0.0724 ms
+[254] img_253.png sharpen 128x128 0.0792 ms
+[254] img_253.png emboss 128x128 0.0764 ms
+[255] img_254.png sobel 128x128 0.0849 ms
+[255] img_254.png blur 128x128 0.0816 ms
+[255] img_254.png sharpen 128x128 0.0873 ms
+[255] img_254.png emboss 128x128 0.0850 ms
+[256] img_255.png sobel 128x128 0.0804 ms
+[256] img_255.png blur 128x128 0.0765 ms
+[256] img_255.png sharpen 128x128 0.0844 ms
+[256] img_255.png emboss 128x128 0.0818 ms
